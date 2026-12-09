@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="am">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal portfolio of a frontend developer trained at EthioCoder">
+  <title>Gizealew Bewket — Frontend Developer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Ethiopic:wght@400;600;700&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ========== HEADER / NAV ========== -->
+  <header id="header">
+    <nav class="navbar">
+      <a href="#hero" class="logo">
+        <img src="assets/certificates/lebe_amelak_dawite.jpg" alt="Gizealew Bewket" class="logo-img" onerror="this.src='assets/certificates/lebe_amelak_dawite.jpg'">
+        <span data-am="ግዚአለው በውቀት" data-en="Gizealew Bewket">ግዚአለው በውቀት</span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#about" data-am="ስለ እኔ" data-en="About">ስለ እኔ</a></li>
+        <li><a href="#skills" data-am="ክህሎቶች" data-en="Skills">ክህሎቶች</a></li>
+        <li><a href="#projects" data-am="ፕሮጀክቶች" data-en="Projects">ፕሮጀክቶች</a></li>
+        <li><a href="#certificates" data-am="ሰርተፊኬቶች" data-en="Certificates">ሰርተፊኬቶች</a></li>
+        <li><a href="#education" data-am="ትምህርት" data-en="Education">ትምህርት</a></li>
+        <li><a href="#contact" data-am="እውቂያ" data-en="Contact">እውቂያ</a></li>
+        <li>
+          <button id="langToggle" class="lang-btn" onclick="toggleLanguage()">
+            <span id="langLabel">English</span>
+          </button>
+        </li>
+        <li>
+          <button id="themeToggle" class="theme-btn" onclick="toggleTheme()" aria-label="Theme">
+            🌙
+          </button>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ========== HERO ========== -->
+  <section id="hero">
+    <div class="hero-content">
+      <div class="hero-text">
+        <p class="greeting" data-am="ሰላም 👋 እኔ" data-en="Hi 👋 I am">ሰላም 👋 እኔ</p>
+        <h1 data-am="ግዚአለው በውቀት" data-en="Gizealew Bewket">ግዚአለው በውቀት</h1>
+        <h2 class="typed-text">
+          <span id="typed"></span><span class="cursor">|</span>
+        </h2>
+        <p class="hero-desc"
+           data-am="የፍሮንትኤንድ ገንቢ ነኝ። በHTML፣ CSS፣ JavaScript እና በEthioCoder ስልጠና ተጠቃሚ ሆኛለሁ። የተማርኩትን በተግባር ላይ በማዋል ድህረ ገጾችን እሠራለሁ።"
+           data-en="I am a frontend developer. Trained in HTML, CSS, JavaScript and EthioCoder. I build real-world websites applying what I learned.">
+          የፍሮንትኤንድ ገንቢ ነኝ። በHTML፣ CSS፣ JavaScript እና በEthioCoder ስልጠና ተጠቃሚ ሆኛለሁ። የተማርኩትን በተግባር ላይ በማዋል ድህረ ገጾችን እሠራለሁ።
+        </p>
+        <div class="hero-buttons">
+          <a href="#projects" class="btn btn-primary" data-am="ፕሮጀክቶቼን ተመልከት" data-en="View My Projects">ፕሮጀክቶቼን ተመልከት</a>
+          <a href="assets/cv.pdf" download class="btn btn-outline" data-am="CV አውርድ" data-en="Download CV">CV አውርድ</a>
+        </div>
+        <div class="social-links">
+          <a href="https://github.com/username" target="_blank" title="GitHub">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+          </a>
+          <a href="https://linkedin.com/in/username" target="_blank" title="LinkedIn">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+          </a>
+          <a href="https://t.me/username" target="_blank" title="Telegram">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M11.944 0A12 12 0 000 12a12 12 0 0012 12 12 12 0 0012-12A12 12 0 0012 0a12 12 0 00-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 01.171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>
+          </a>
+          <a href="mailto:gizealewbewket@email.com" title="Email">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="profile-wrapper">
+        <img src="assets/profile.jpg" alt="Gizealew Bewket" class="profile-img">
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== ABOUT ========== -->
+  <section id="about" class="section">
+    <h2 class="section-title" data-am="ስለ እኔ" data-en="About Me">ስለ እኔ</h2>
+    <div class="about-grid">
+      <div class="about-card">
+        <div class="icon">👨‍💻</div>
+        <h3 data-am="የፍሮንትኤንድ ገንቢ" data-en="Frontend Developer">የፍሮንትኤንድ ገንቢ</h3>
+        <p data-am="በHTML፣ CSS እና JavaScript ድህረ ገጾችን እሠራለሁ። ንጹህ እና ፈጣን ኮድ መጻፍ እወዳለሁ።"
+           data-en="I build websites using HTML, CSS and JavaScript. I love writing clean and fast code.">
+          በHTML፣ CSS እና JavaScript ድህረ ገጾችን እሠራለሁ። ንጹህ እና ፈጣን ኮድ መጻፍ እወዳለሁ።
+        </p>
+      </div>
+      <div class="about-card">
+        <div class="icon">🎓</div>
+        <h3 data-am="የEthioCoder ተማሪ" data-en="EthioCoder Trainee">የEthioCoder ተማሪ</h3>
+        <p data-am="በEthioCoder የዌብ ልማት ስልጠና ተሳትፌ ሰርተፊኬት አግኝቻለሁ።"
+           data-en="Completed EthioCoder web development training and earned a certificate.">
+          በEthioCoder የዌብ ልማት ስልጠና ተሳትፌ ሰርተፊኬት አግኝቻለሁ።
+        </p>
+      </div>
+      <div class="about-card">
+        <div class="icon">🚀</div>
+        <h3 data-am="ሁልጊዜ እየተማርኩ" data-en="Always Learning">ሁልጊዜ እየተማርኩ</h3>
+        <p data-am="አዲስ ቴክኖሎጂዎችን እየተማርኩ ክህሎቴን ለማሳደግ እሞክራለሁ።"
+           data-en="I keep learning new technologies to grow my skills every day.">
+          አዲስ ቴክኖሎጂዎችን እየተማርኩ ክህሎቴን ለማሳደግ እሞክራለሁ።
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SKILLS ========== -->
+  <section id="skills" class="section">
+    <h2 class="section-title" data-am="ክህሎቶች" data-en="Skills">ክህሎቶች</h2>
+    <div class="skills-grid">
+      <div class="skill">
+        <div class="skill-header"><span>HTML5</span><span>90%</span></div>
+        <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
+      </div>
+      <div class="skill">
+        <div class="skill-header"><span>CSS3</span><span>85%</span></div>
+        <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+      </div>
+      <div class="skill">
+        <div class="skill-header"><span>JavaScript</span><span>75%</span></div>
+        <div class="skill-bar"><div class="skill-fill" data-width="75"></div></div>
+      </div>
+      <div class="skill">
+        <div class="skill-header"><span>Responsive Design</span><span>80%</span></div>
+        <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+      </div>
+      <div class="skill">
+        <div class="skill-header"><span>Git & GitHub</span><span>70%</span></div>
+        <div class="skill-bar"><div class="skill-fill" data-width="70"></div></div>
+      </div>
+      <div class="skill">
+        <div class="skill-header"><span>Problem Solving</span><span>85%</span></div>
+        <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PROJECTS ========== -->
+  <section id="projects" class="section">
+    <h2 class="section-title" data-am="ፕሮጀክቶች" data-en="Projects">ፕሮጀክቶች</h2>
+    <p class="section-subtitle"
+       data-am="በHTML፣ CSS እና JavaScript የሠራኋቸው ተግባራዊ ፕሮጀክቶች። በቀጥታ ለመሞከር 'Live Demo' ይጫኑ።"
+       data-en="Hands-on projects built with HTML, CSS, and JavaScript. Click 'Live Demo' to try them.">
+      በHTML፣ CSS እና JavaScript የሠራኋቸው ተግባራዊ ፕሮጀክቶች። በቀጥታ ለመሞከር 'Live Demo' ይጫኑ።
+    </p>
+
+    <div class="filter-buttons">
+      <button class="filter-btn active" data-filter="all" data-am="ሁሉም" data-en="All">ሁሉም</button>
+      <button class="filter-btn" data-filter="web" data-am="ዌብ" data-en="Web">ዌብ</button>
+      <button class="filter-btn" data-filter="app" data-am="መተግባሪያ" data-en="App">መተግባሪያ</button>
+    </div>
+
+    <div class="projects-grid" id="projectsGrid">
+      <article class="project-card" data-category="web">
+        <div class="project-image">
+          <img src="assets/projects/weather-app.png" alt="Weather App" onerror="this.src='https://via.placeholder.com/400x250/1a1a2e/e94560?text=Weather+App'">
+          <div class="project-overlay">
+            <a href="projects/weather-app/index.html" target="_blank" class="overlay-btn" data-am="በቀጥታ ተመልከት" data-en="Live Demo">በቀጥታ ተመልከት</a>
+          </div>
+        </div>
+        <div class="project-info">
+          <h3>Weather App</h3>
+          <p data-am="በከተማ ስም ወቅታዊ የአየር ሁኔታ፣ ሙቀት፣ እርጥበት እና ንፋስ የሚያሳይ መተግበሪያ (Open-Meteo API)።"
+             data-en="City weather lookup showing temperature, conditions, humidity, and wind using Open-Meteo API.">
+            በከተማ ስም ወቅታዊ የአየር ሁኔታ፣ ሙቀት፣ እርጥበት እና ንፋስ የሚያሳይ መተግበሪያ (Open-Meteo API)።
+          </p>
+          <div class="tech-tags"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>API</span></div>
+        </div>
+      </article>
+
+      <article class="project-card" data-category="app">
+        <div class="project-image">
+          <img src="assets/projects/todo-app.png" alt="Todo List" onerror="this.src='https://via.placeholder.com/400x250/1a1a2e/e94560?text=Todo+List'">
+          <div class="project-overlay">
+            <a href="projects/todo-app/index.html" target="_blank" class="overlay-btn" data-am="በቀጥታ ተመልከት" data-en="Live Demo">በቀጥታ ተመልከት</a>
+          </div>
+        </div>
+        <div class="project-info">
+          <h3>Todo List</h3>
+          <p data-am="ስራዎችን መጨመር፣ ማጠናቀቅ፣ ማጣራት እና ማጥፋት የሚቻልበት፤ ውሂቡን በLocalStorage የሚያቆይ መተግበሪያ።"
+             data-en="Task manager with add, filter, complete, delete, and persistent LocalStorage saving.">
+            ስራዎችን መጨመር፣ ማጠናቀቅ፣ ማጣራት እና ማጥፋት የሚቻልበት፤ ውሂቡን በLocalStorage የሚያቆይ መተግበሪያ።
+          </p>
+          <div class="tech-tags"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>LocalStorage</span></div>
+        </div>
+      </article>
+
+      <article class="project-card" data-category="app">
+        <div class="project-image">
+          <img src="assets/projects/calculator.png" alt="Calculator" onerror="this.src='https://via.placeholder.com/400x250/1a1a2e/e94560?text=Calculator'">
+          <div class="project-overlay">
+            <a href="projects/calculator/index.html" target="_blank" class="overlay-btn" data-am="በቀጥታ ተመልከት" data-en="Live Demo">በቀጥታ ተመልከት</a>
+          </div>
+        </div>
+        <div class="project-info">
+          <h3>Calculator</h3>
+          <p data-am="መሰረታዊ የሂሳብ ስሌቶችን (`+`, `−`, `×`, `÷`, `%`)፣ ማጽዳት እና ማጥፋት የሚሰራ ካልኩሌተር።"
+             data-en="Interactive calculator supporting arithmetic operations, backspace, clear, and input validation.">
+            መሰረታዊ የሂሳብ ስሌቶችን (`+`, `−`, `×`, `÷`, `%`)፣ ማጽዳት እና ማጥፋት የሚሰራ ካልኩሌተር።
+          </p>
+          <div class="tech-tags"><span>HTML5</span><span>CSS3</span><span>JavaScript</span></div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ========== CERTIFICATES ========== -->
+  <section id="certificates" class="section">
+    <h2 class="section-title" data-am="ሰርተፊኬቶች" data-en="Certificates">ሰርተፊኬቶች</h2>
+    <p class="section-subtitle"
+       data-am="ከEthioCoder ስልጠና እና ከትምህርት ተግባራት ያገኘኋቸው ሰርተፊኬቶች። ለማየት ፎቶውን ተጫን።"
+       data-en="Certificates from EthioCoder training and academic milestones. Click a photo to view.">
+      ከEthioCoder ስልጠና እና ከትምህርት ተግባራት ያገኘኋቸው ሰርተፊኬቶች። ለማየት ፎቶውን ተጫን።
+    </p>
+
+    <h3 class="cert-group-title" data-am="EthioCoder ስልጠና" data-en="EthioCoder Training">EthioCoder ስልጠና</h3>
+    <div class="cert-grid">
+      <div class="cert-card" onclick="openLightbox('assets/certificates/Android_developer.jpg', 'EthioCoder — Android Developer')">
+        <img src="assets/certificates/Android_developer.jpg" alt="EthioCoder Android Cert">
+        <div class="cert-info">
+          <h4 data-am="EthioCoder — Android Developer" data-en="EthioCoder — Android Developer">EthioCoder — Android Developer</h4>
+          <p data-am="የአንድሮይድ ልማት ስልጠና ማጠናቀቂያ" data-en="Android development training completion">የአንድሮይድ ልማት ስልጠና ማጠናቀቂያ</p>
+        </div>
+      </div>
+
+      <div class="cert-card" onclick="openLightbox('assets/certificates/Data_Scince.jpg', 'EthioCoder — Data Science')">
+        <img src="assets/certificates/Data_Scince.jpg" alt="EthioCoder Data Science Cert">
+        <div class="cert-info">
+          <h4 data-am="EthioCoder — Data Science" data-en="EthioCoder — Data Science">EthioCoder — Data Science</h4>
+          <p data-am="የData Science ስልጠና ማጠናቀቂያ" data-en="Data Science training completion">የData Science ስልጠና ማጠናቀቂያ</p>
+        </div>
+      </div>
+
+      <div class="cert-card" onclick="openLightbox('assets/certificates/Artificial_intelligence.jpg', 'EthioCoder — Artificial Intelligence')">
+        <img src="assets/certificates/Artificial_intelligence.jpg" alt="EthioCoder AI Cert">
+        <div class="cert-info">
+          <h4 data-am="EthioCoder — Artificial Intelligence" data-en="EthioCoder — Artificial Intelligence">EthioCoder — Artificial Intelligence</h4>
+          <p data-am="የArtificial Intelligence ስልጠና ማጠናቀቂያ" data-en="Artificial Intelligence training completion">የArtificial Intelligence ስልጠና ማጠናቀቂያ</p>
+        </div>
+      </div>
+    </div>
+
+    <h3 class="cert-group-title" data-am="የክፍል ማጠናቀቂያ" data-en="Grade Completion">የክፍል ማጠናቀቂያ</h3>
+    <div class="cert-grid">
+      <div class="cert-card" onclick="openLightbox('assets/certificates/Greade_8.jpg', 'Grade 8 Completion')">
+        <img src="assets/certificates/Greade_8.jpg" alt="Grade 8 Certificate">
+        <div class="cert-info">
+          <h4 data-am="የስምንተኛ ክፍል ማጠናቀቂያ" data-en="Grade 8 Completion">የስምንተኛ ክፍል ማጠናቀቂያ</h4>
+          <p data-am="የስምንተኛ ክፍል ውጤት" data-en="Grade 8 Result">የስምንተኛ ክፍል ውጤት</p>
+        </div>
+      </div>
+
+      <div class="cert-card" onclick="openLightbox('assets/certificates/Greade_12.jpg', 'Grade 12 Completion')">
+        <img src="assets/certificates/Greade_12.jpg" alt="Grade 12 Certificate">
+        <div class="cert-info">
+          <h4 data-am="የ12ኛ ክፍል ማጠናቀቂያ" data-en="Grade 12 Completion">የ12ኛ ክፍል ማጠናቀቂያ</h4>
+          <p data-am="የ12ኛ ክፍል ውጤት" data-en="Grade 12 Result">የ12ኛ ክፍል ውጤት</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== EDUCATION ========== -->
+  <section id="education" class="section">
+    <h2 class="section-title" data-am="ትምህርት" data-en="Education">ትምህርት</h2>
+    <div class="timeline">
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <span class="timeline-date">2024 — Present</span>
+          <h3 data-am="የዩኒቨርሲቲ ትምህርት" data-en="University Studies">የዩኒቨርሲቲ ትምህርት</h3>
+          <p data-am="የኮምፒውተር ሳይንስ / የመረጃ ቴክኖሎጂ ትምህርት" data-en="Computer Science / Information Technology">የኮምፒውተር ሳይንስ / የመረጃ ቴክኖሎጂ ትምህርት</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <span class="timeline-date">2024</span>
+          <h3 data-am="EthioCoder ስልጠና" data-en="EthioCoder Training">EthioCoder ስልጠና</h3>
+          <p data-am="የዌብ ልማት ስልጠና በHTML፣ CSS እና JavaScript" data-en="Web development training in HTML, CSS and JavaScript">የዌብ ልማት ስልጠና በHTML፣ CSS እና JavaScript</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <span class="timeline-date">2023</span>
+          <h3 data-am="የሁለተኛ ደረጃ ትምህርት" data-en="High School">የሁለተኛ ደረጃ ትምህርት</h3>
+          <p data-am="የሁለተኛ ደረጃ ትምህርት ማጠናቀቂያ" data-en="High school completion">የሁለተኛ ደረጃ ትምህርት ማጠናቀቂያ</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT ========== -->
+  <section id="contact" class="section">
+    <h2 class="section-title" data-am="እውቂያ" data-en="Contact">እውቂያ</h2>
+    <p class="section-subtitle"
+       data-am="ስራ ለመስጠት ወይም ጥያቄ ካለዎት ያግኙኝ።"
+       data-en="Reach out if you want to hire me or have a question.">
+      ስራ ለመስጠት ወይም ጥያቄ ካለዎት ያግኙኝ።
+    </p>
+
+    <div class="contact-grid">
+      <a href="mailto:gizealewbewket@email.com" class="contact-card">
+        <div class="icon">📧</div>
+        <h3 data-am="ኢሜይል" data-en="Email">ኢሜይል</h3>
+        <p>gizealewbewket@email.com</p>
+      </a>
+      <a href="tel:+251992162174" class="contact-card">
+        <div class="icon">📱</div>
+        <h3 data-am="ስልክ" data-en="Phone">ስልክ</h3>
+        <p>+251 992162174</p>
+      </a>
+      <a href="https://t.me/username" target="_blank" class="contact-card">
+        <div class="icon">💬</div>
+        <h3>Telegram</h3>
+        <p>God change my Life</p>
+      </a>
+      <a href="https://linkedin.com/in/username" target="_blank" class="contact-card">
+        <div class="icon">💼</div>
+        <h3>LinkedIn</h3>
+        <p>/in/username</p>
+      </a>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer>
+    <div class="footer-content">
+      <p data-am="© 2019 ዓም ግዚአለው በውቀት — በHTML፣ CSS እና JavaScript የተሠራ" data-en="© 2019 E.C Gizealew Bewket — Built with HTML, CSS and JavaScript">
+        © 2019 ዓም ግዚአለው በውቀት — በHTML፣ CSS እና JavaScript የተሠራ
+      </p>
+      <a href="#hero" class="back-to-top" id="backToTop" title="Top">↑</a>
+    </div>
+  </footer>
+
+  <!-- ========== LIGHTBOX ========== -->
+  <div id="lightbox" onclick="closeLightbox()">
+    <span class="lightbox-close">&times;</span>
+    <img id="lightboxImg" src="" alt="Certificate">
+    <p id="lightboxCaption"></p>
+  </div>
+  <!-- ========== CONTACT ========== -->
+  <section id="contact" class="section">
+    <h2 class="section-title" data-am="እውቂያ" data-en="Contact">እውቂያ</h2>
+    <p class="section-subtitle"
+       data-am="ስራ ለመስጠት ወይም ጥያቄ ካለዎት በቀጥታ ያግኙኝ።"
+       data-en="Reach out directly if you want to hire me or have a question.">
+      ስራ ለመስጠት ወይም ጥያቄ ካለዎት በቀጥታ ያግኙኝ።
+    </p>
+
+    <div class="contact-grid">
+      <a href="mailto:gizealewbewket@email.com" class="contact-card">
+        <div class="icon">📧</div>
+        <h3 data-am="ኢሜይል" data-en="Email">ኢሜይል</h3>
+        <p>gizealewbewket@email.com</p>
+      </a>
+
+      <a href="tel:+251992162174" class="contact-card" title="Click to call">
+        <div class="icon">📞</div>
+        <h3 data-am="ስልክ (ቀጥታ ጥሪ)" data-en="Phone (Direct Call)">ስልክ (ቀጥታ ጥሪ)</h3>
+        <p>+251 992162174</p>
+      </a>
+
+      <div class="contact-card">
+        <div class="icon">📍</div>
+        <h3 data-am="አድራሻ" data-en="Address">አድራሻ</h3>
+        <p id="directAddress"
+           data-am="ደባርቅ / ጎንደር፣ አማራ፣ ኢትዮጵያ"
+           data-en="Debark / Gondar, Amhara, Ethiopia">
+          ደባርቅ / ጎንደር፣ አማራ፣ ኢትዮጵያ
+        </p>
+      </div>
+
+      <a href="https://t.me/username" target="_blank" class="contact-card">
+        <div class="icon">💬</div>
+        <h3>Telegram</h3>
+        <p>@username</p>
+      </a>
+    </div>
+
+    <div class="manage-bar">
+      <button type="button" class="btn btn-primary" onclick="openManagerModal()"
+              data-am="✏️ ፎቶ እና መረጃ ያስገቡ / ያዘምኑ"
+              data-en="✏️ Upload Photo & Add Content">
+        ✏️ ፎቶ እና መረጃ ያስገቡ / ያዘምኑ
+      </button>
+    </div>
+  </section>
+
+  <!-- ========== PORTFOLIO MANAGER MODAL ========== -->
+  <div id="managerModal" class="modal-backdrop" aria-hidden="true">
+    <div class="modal-box" onclick="event.stopPropagation()">
+      <div class="modal-header">
+        <h3 data-am="የፖርትፎሊዮ ማስተካከያ" data-en="Portfolio Content Manager">የፖርትፎሊዮ ማስተካከያ</h3>
+        <button type="button" class="modal-close" onclick="closeManagerModal()">&times;</button>
+      </div>
+
+      <div class="modal-tabs">
+        <button type="button" class="modal-tab active" data-tab="tab-profile">Profile Photo</button>
+        <button type="button" class="modal-tab" data-tab="tab-skill">Skill</button>
+        <button type="button" class="modal-tab" data-tab="tab-project">Project</button>
+        <button type="button" class="modal-tab" data-tab="tab-cert">Certificate</button>
+        <button type="button" class="modal-tab" data-tab="tab-edu">Education</button>
+      </div>
+
+      <!-- 1. Profile Photo -->
+      <div class="tab-panel active" id="tab-profile">
+        <label class="field-label">Select new profile image:</label>
+        <input type="file" id="profileUploadInput" accept="image/*" />
+        <div class="modal-actions">
+          <button type="button" class="btn btn-primary" id="saveProfileBtn">Save Photo</button>
+          <button type="button" class="btn btn-outline" id="resetProfileBtn">Reset Photo</button>
+        </div>
+      </div>
+
+      <!-- 2. Skill -->
+      <form class="tab-panel" id="tab-skill">
+        <label class="field-label">Skill Name</label>
+        <input type="text" id="skillNameInput" placeholder="e.g. React.js" required />
+        <label class="field-label">Level (0 - 100)</label>
+        <input type="number" id="skillPercentInput" min="0" max="100" value="80" required />
+        <div class="modal-actions">
+          <button type="submit" class="btn btn-primary">Add Skill</button>
+        </div>
+      </form>
+
+      <!-- 3. Project -->
+      <form class="tab-panel" id="tab-project">
+        <label class="field-label">Project Title</label>
+        <input type="text" id="projTitleInput" placeholder="e.g. Portfolio Website" required />
+        <label class="field-label">Category</label>
+        <select id="projCategoryInput">
+          <option value="web">Web</option>
+          <option value="app">App</option>
+        </select>
+        <label class="field-label">Description</label>
+        <textarea id="projDescInput" rows="2" placeholder="What does this project do?" required></textarea>
+        <label class="field-label">Tech Tags (comma separated)</label>
+        <input type="text" id="projTagsInput" placeholder="HTML, CSS, JavaScript" />
+        <label class="field-label">Live Demo Link (optional)</label>
+        <input type="text" id="projLinkInput" placeholder="projects/todo-app/index.html" />
+        <label class="field-label">Project Image (optional)</label>
+        <input type="file" id="projImgInput" accept="image/*" />
+        <div class="modal-actions">
+          <button type="submit" class="btn btn-primary">Add Project</button>
+        </div>
+      </form>
+
+      <!-- 4. Certificate -->
+      <form class="tab-panel" id="tab-cert">
+        <label class="field-label">Certificate Title</label>
+        <input type="text" id="certTitleInput" placeholder="e.g. EthioCoder — Frontend" required />
+        <label class="field-label">Group</label>
+        <select id="certGroupInput">
+          <option value="training">EthioCoder Training</option>
+          <option value="grade">Grade Completion</option>
+        </select>
+        <label class="field-label">Description</label>
+        <input type="text" id="certDescInput" placeholder="Short description" required />
+        <label class="field-label">Certificate Image</label>
+        <input type="file" id="certImgInput" accept="image/*" required />
+        <div class="modal-actions">
+          <button type="submit" class="btn btn-primary">Add Certificate</button>
+        </div>
+      </form>
+
+      <!-- 5. Education -->
+      <form class="tab-panel" id="tab-edu">
+        <label class="field-label">Year / Period</label>
+        <input type="text" id="eduDateInput" placeholder="e.g. 2026" required />
+        <label class="field-label">Title</label>
+        <input type="text" id="eduTitleInput" placeholder="e.g. B.Sc. Computer Science" required />
+        <label class="field-label">Details</label>
+        <input type="text" id="eduDescInput" placeholder="University / Program details" required />
+        <div class="modal-actions">
+          <button type="submit" class="btn btn-primary">Add Education</button>
+        </div>
+      </form>
+
+      <div class="modal-footer-tools">
+        <button type="button" class="btn-small" id="exportDataBtn">Export JSON</button>
+        <button type="button" class="btn-small danger" id="resetAllDataBtn">Reset Custom Items</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

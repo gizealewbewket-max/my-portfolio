@@ -1,0 +1,126 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #0f0f1a;
+  color: #f0f0f0;
+  font-family: 'Poppins', 'Segoe UI', Tahoma, sans-serif;
+  padding: 1.5rem;
+}
+
+.weather-app {
+  width: 100%;
+  max-width: 440px;
+  background: #1a1a2e;
+  border: 1px solid #2a2a40;
+  border-radius: 20px;
+  padding: 1.75rem;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
+}
+
+.weather-header {
+  margin-bottom: 1.25rem;
+}
+
+.weather-header h1 {
+  font-size: 1.8rem;
+  margin-bottom: 0.25rem;
+}
+
+.weather-header p {
+  color: #aaaaaa;
+  font-size: 0.9rem;
+}
+
+.search-form {
+  display: flex;
+  gap: 0.6rem;
+  margin-bottom: 1rem;
+}
+
+.search-form input {
+  flex: 1;
+  padding: 0.8rem 1rem;
+  border-radius: 12px;
+  border: 1px solid #2e2e48;
+  background: #0f0f1a;
+  color: #ffffff;
+  font-size: 0.92rem;
+  outline: none;
+}
+
+.search-form input:focus {
+  border-color: #e94560;
+}
+
+.btn-search {
+  padding: 0.8rem 1.2rem;
+  border: none;
+  border-radius: 12px;
+  background: #e94560;
+  color: #ffffff;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.btn-search:hover {
+  background: #c73350;
+}
+
+.status-msg {
+  min-height: 1.4rem;
+  font-size: 0.9rem;
+  color: #ff6b84;
+  margin-bottom: 0.75rem;
+}
+
+.weather-card {
+  background: #24243e;
+  border: 1px solid #2f2f4d;
+  border-radius: 16px;
+  padding: 1.5rem;
+  text-align: center;
+}
+
+.weather-card.hidden {
+  display: none;
+}
+
+.temp {
+  font-size: 2.8rem;
+  font-weight: 700;
+  color: #e94560;
+  margin: 0.4rem 0;
+}
+
+.condition {
+  color: #dddddd;
+  margin-bottom: 1.25rem;
+}
+
+.details {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.75rem;
+  border-top: 1px solid #343454;
+  padding-top: 1rem;
+}
+
+.details div {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.details span {
+  font-size: 0.8rem;
+  color: #aaaaaa;
+}

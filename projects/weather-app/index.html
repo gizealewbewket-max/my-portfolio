@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Weather App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="weather-app">
+    <header class="weather-header">
+      <h1>Weather App</h1>
+      <p>Check current weather by city name</p>
+    </header>
+
+    <form class="search-form" id="weatherForm">
+      <input
+        type="text"
+        id="cityInput"
+        placeholder="Enter city (e.g. Debark, Gondar, Addis Ababa)..."
+        autocomplete="off"
+        required
+      />
+      <button type="submit" class="btn-search">Search</button>
+    </form>
+
+    <p class="status-msg" id="statusMsg"></p>
+
+    <section class="weather-card hidden" id="weatherCard">
+      <h2 id="cityName">—</h2>
+      <div class="temp" id="temperature">—°C</div>
+      <p class="condition" id="condition">—</p>
+      <div class="details">
+        <div>
+          <span>Humidity</span>
+          <strong id="humidity">—%</strong>
+        </div>
+        <div>
+          <span>Wind</span>
+          <strong id="wind">— km/h</strong>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
